@@ -81,7 +81,7 @@ philosophy: Build -> Experiment -> Innovate
 
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/simran2104/simran2104/output/github-contribution-grid-snake-dark.svg"
+    src="https://raw.githubusercontent.com/simran2104/simran2104/output/github-contribution-grid-snake.svg"
     alt="GitHub Contribution Snake"
     width="100%"
   />
