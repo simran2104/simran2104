@@ -2,7 +2,7 @@
 <div align="center">
 
 <!-- HERO -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Simran+Dhiman+%F0%9F%91%8B;Software+Engineer+%7C+AI+Enthusiast;Building+Intelligent+Applications+%F0%9F%A4%96;Engineering+Scalable+Software+Systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Simran+Dhiman+%F0%9F%91%8B;Software+Engineer+%7C+AI+Enthusiast" alt="Typing SVG" />
 
 <p>
   <a href="https://github.com/simran2104">
