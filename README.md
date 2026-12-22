@@ -53,21 +53,22 @@ philosophy: Build -> Experiment -> Innovate
 
 ### 🧠 AI / MACHINE LEARNING
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,jupyter" />
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn" />
+<img src="https://cdn.simpleicons.org/jupyter/F37626" height="48" />
 
-<br/><br/>
+<br/>
 
 ### 💻 PROGRAMMING LANGUAGES
 
 <img src="https://skillicons.dev/icons?i=java,js,python,html,css" />
 
-<br/><br/>
+<br/>
 
 ### ⚙️ BACKEND & DATABASES
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,spring,postgres,mysql,rabbitmq" />
 
-<br/><br/>
+<br/>
 
 ### ☁️ CLOUD & ENGINEERING TOOLS
 
