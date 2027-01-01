@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/github/followers/simran2104?style=for-the-badge&color=blue&logo=github" alt="Followers"/>
   </a>
   <a href="https://www.linkedin.com/in/simran2104/">
-  <img src="https://img.shields.io/badge/LinkedIn_Followers-7.3K%2B-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Followers"/>
+  <img src="https://img.shields.io/badge/LinkedIn_Followers-7.4K%2B-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Followers"/>
 </a>
 </p>
 
